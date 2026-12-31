@@ -2,13 +2,21 @@
 
 A study skill for ChatGPT and Claude. Bring a problem, your notes or a first attempt. Ask for a hint, a correction, a worked solution or a quiz.
 
-**Draft 0.1** · The teaching method is open for testing and revision.
+**0.1 · First teaching draft** · Start with your own course materials. The tutor asks before consulting outside sources and revisits mistakes until you can handle a new case independently.
 
 ## Try it
 
 > I solved x² = x by dividing both sides by x. I got x = 1. Check my reasoning without finishing the problem.
 
 The tutor should ask what must be true before dividing by x. Once you repair the argument, try a different equation and see whether you can spot the same issue unaided.
+
+> I’m starting mechanics from scratch. Pick one problem from my sheet, give me the essential formulas and help me make the first decision.
+
+> I’ll dictate what I remember about these two historical accounts. Check it against my notes, then give me a passage that could support either interpretation.
+
+> Use my past papers to write a 20-question mock exam. Hold the answers until I submit.
+
+For another session, save the short progress summary and paste it into your next chat.
 
 ## Setup
 
