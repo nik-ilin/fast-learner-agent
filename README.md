@@ -1,8 +1,14 @@
-# Study Loop
+# Fast Learner Agent
 
 A study skill for ChatGPT and Claude. Bring a problem, your notes or a first attempt. Ask for a hint, a correction, a worked solution or a quiz.
 
-**0.1 · First teaching draft** · Start with your own course materials. The tutor asks before consulting outside sources and revisits mistakes until you can handle a new case independently.
+**0.2 · Multilingual study** · Start with your own course materials. The tutor asks before consulting outside sources and revisits mistakes until you can handle a new case independently.
+
+## Source language
+
+Your course materials come first in any language. With your permission, the tutor looks first for reliable work originally written in your study language. Other languages can fill gaps or offer a different approach. The tutor explains those sources in your language and keeps your course notation.
+
+> Teach me in Spanish using my English notes. You may look for another proof. Start with Spanish originals and explain any Japanese sources in Spanish.
 
 ## Try it
 
@@ -20,11 +26,11 @@ For another session, save the short progress summary and paste it into your next
 
 ## Setup
 
-- **ChatGPT Projects** — Open [SKILL.md](study-loop/SKILL.md). Copy from the heading “Study Loop” to the end into your project instructions. Add course materials to that project.
-- **Claude** — Upload [study-loop.zip](study-loop.zip) through Customize → Skills → + → Create skill → Upload a skill. Enable it.
+- **ChatGPT Projects** — Open [SKILL.md](fast-learner-agent/SKILL.md). Copy from the heading “Fast Learner Agent” to the end into your project instructions. Add course materials to that project.
+- **Claude** — Upload [fast-learner-agent.zip](fast-learner-agent.zip) through Customize → Skills → + → Create skill → Upload a skill. Enable it.
 - **ChatGPT with Skills enabled** — Open Plugins → Skills → Add → Create with editor. Use the name and description at the top of the file and paste the body as instructions.
 
-The tutor responds in your language. No API key or scripts are needed. To rebuild the archive after editing, run `zip -X study-loop.zip study-loop/SKILL.md study-loop/LICENSE` from the repository root.
+The tutor responds in your language. No API key or scripts are needed. To rebuild the archive after editing, run `zip -X fast-learner-agent.zip fast-learner-agent/SKILL.md fast-learner-agent/LICENSE` from the repository root.
 
 ## Feedback
 
