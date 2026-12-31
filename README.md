@@ -1,39 +1,55 @@
 # Fast Learner Agent
 
-A study skill for ChatGPT and Claude. Bring a problem, your notes or a first attempt. Ask for a hint, a correction, a worked solution or a quiz.
+[Español](README.es.md) · [Download for Claude](https://github.com/nik-ilin/fast-learner-agent/raw/refs/heads/main/fast-learner-agent.zip) · [Instructions for ChatGPT](fast-learner-agent/SKILL.md) · [MIT license](LICENSE)
 
-**0.2 · Multilingual study** · Start with your own course materials. The tutor asks before consulting outside sources and revisits mistakes until you can handle a new case independently.
+Turn your notes and past exams into guided practice in ChatGPT or Claude. Try a problem, get a hint at the first step that breaks down, then tackle a different problem without help.
 
-## Source language
+> **Student** · I solved x² = x by dividing both sides by x. I got x = 1. Just give me a hint.
+>
+> **Tutor** · What has to be true about x before you can divide by it?
+>
+> **Student** · It has to be nonzero. I lost x = 0, which also works.
+>
+> **Tutor** · Exactly. Now try (t − 2)(t + 1) = 3(t − 2). Which values solve it?
 
-Your course materials come first in any language. With your permission, the tutor looks first for reliable work originally written in your study language. Other languages can fill gaps or offer a different approach. The tutor explains those sources in your language and keeps your course notation.
+## Get started
 
-> Teach me in Spanish using my English notes. You may look for another proof. Start with Spanish originals and explain any Japanese sources in Spanish.
+**ChatGPT** · Create a project for your course. Open [SKILL.md](fast-learner-agent/SKILL.md) and copy everything from the **Fast Learner Agent** heading to the end into the project instructions. Add a problem sheet or a few pages of notes and start a chat in that project.
 
-## Try it
+**Claude** · [Download the skill ZIP](https://github.com/nik-ilin/fast-learner-agent/raw/refs/heads/main/fast-learner-agent.zip). In **Customize → Skills → + → Create skill → Upload a skill**, upload the ZIP intact and enable it. Use the linked file instead of GitHub’s repository archive.
 
-> I solved x² = x by dividing both sides by x. I got x = 1. Check my reasoning without finishing the problem.
+**Any chat** · For a single session, paste the same instructions into a chat along with your first question. The skill is plain Markdown. It contains no executable code and requires no API key.
 
-The tutor should ask what must be true before dividing by x. Once you repair the argument, try a different equation and see whether you can spot the same issue unaided.
+## Pick a starting point
 
-> I’m starting mechanics from scratch. Pick one problem from my sheet, give me the essential formulas and help me make the first decision.
+| Goal | Try this prompt |
+| --- | --- |
+| Start from zero | “Pick the easiest mechanics problem on my sheet. Give me the essential formulas and one hint, then wait.” |
+| Understand a proof | “Take one assumption out of this theorem. Help me find a counterexample.” |
+| Recall a topic | “I’ll dictate what I remember. Check it against my notes and ask about the most important gap first.” |
+| Defend an interpretation | “Give me a passage from these texts. Once I defend my reading, challenge it with a competing one.” |
+| Rehearse an exam | “Use my past papers to write 20 new questions in the same style. Hold the answers until I submit.” |
 
-> I’ll dictate what I remember about these two historical accounts. Check it against my notes, then give me a passage that could support either interpretation.
+## What happens next
 
-> Use my past papers to write a 20-question mock exam. Hold the answers until I submit.
+- **Sources** · Your material comes first. The tutor asks before searching elsewhere and prioritizes sources originally written in your study language. You can study in Spanish with English notes.
+- **Feedback** · Ask for a full solution whenever you need one. The tutor revisits mistakes in new contexts and looks for two independent successes before moving on.
+- **Continuity** · Save the end-of-session summary and paste it into your next chat to resume. Check important answers against your course material.
 
-For another session, save the short progress summary and paste it into your next chat.
+## Help improve the skill
 
-## Setup
+[Open an issue](https://github.com/nik-ilin/fast-learner-agent/issues/new) with the assistant you used, a short prompt, what happened and what you expected. Did the tutor give the answer away? Could you solve the next problem alone? Leave out personal data and private course files.
 
-- **ChatGPT Projects** — Open [SKILL.md](fast-learner-agent/SKILL.md). Copy from the heading “Fast Learner Agent” to the end into your project instructions. Add course materials to that project.
-- **Claude** — Upload [fast-learner-agent.zip](fast-learner-agent.zip) through Customize → Skills → + → Create skill → Upload a skill. Enable it.
-- **ChatGPT with Skills enabled** — Open Plugins → Skills → Add → Create with editor. Use the name and description at the top of the file and paste the body as instructions.
+<details>
+<summary>Editing and packaging</summary>
 
-The tutor responds in your language. No API key or scripts are needed. To rebuild the archive after editing, run `zip -X fast-learner-agent.zip fast-learner-agent/SKILL.md fast-learner-agent/LICENSE` from the repository root.
+Edit [SKILL.md](fast-learner-agent/SKILL.md), then rebuild the Claude package from the repository root.
 
-## Feedback
+```sh
+zip -X fast-learner-agent.zip fast-learner-agent/SKILL.md fast-learner-agent/LICENSE
+unzip -t fast-learner-agent.zip
+```
 
-Share the prompt, the response you expected and whether you could solve a similar task without help. Remove personal data and private course material before posting.
+</details>
 
-MIT © 2026 Nikolai Ilin
+**v0.2** · Created by [Nikolai Ilin](https://github.com/nik-ilin) · [MIT](LICENSE)
